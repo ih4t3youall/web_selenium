@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Página Principal{% endblock %}
+
+{% block content %}
+<div class="home-section">
+    <h2 id="home-title">Bienvenido a nuestra página web</h2>
+    <p id="home-description">Esta es una página de ejemplo creada para demostrar pruebas con Selenium.</p>
+    
+    <div class="features">
+        <div class="feature-card">
+            <h3>Feature 1</h3>
+            <p>Primera característica de la aplicación web.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Feature 2</h3>
+            <p>Segunda característica de la aplicación web.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Feature 3</h3>
+            <p>Tercera característica de la aplicación web.</p>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <p id="home-message">¿Listo para contactarnos?</p>
+        <a href="/contacto" class="btn btn-primary" id="contact-button">Ir al formulario de contacto</a>
+    </div>
+</div>
+{% endblock %}
